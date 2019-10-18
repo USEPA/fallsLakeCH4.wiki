@@ -1,11 +1,10 @@
-Welcome to the reservoir_methane wiki!
-
 # DATA MANAGEMENT
 ## github repo 
 * JB cloned to "C:\Users\JBEAULIE\OneDrive - Environmental Protection Agency (EPA)\ENSB Methane\reservoir_methane_jb"
 
 ## input data
 * chl, gc, LGR, chem, eqAreaData, shapefiles, QAPP and other project documents are at "C:\Users\JBEAULIE\OneDrive - Environmental Protection Agency (EPA)\ENSB Methane"
+* John initially put some of these data at "O:\Public\Walker_John".  I migrated to OneDrive.
 * See below for shapefiles
 
 # SURVEY DESIGN
