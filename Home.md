@@ -6,8 +6,7 @@ Welcome to the reservoir_methane wiki!
 
 ## input data
 * chl, gc, LGR, chem, eqAreaData, shapefiles, QAPP and other project documents are at "C:\Users\JBEAULIE\OneDrive - Environmental Protection Agency (EPA)\ENSB Methane"
-* fallsLakeShapefiles are also at: "L:\Priv\Cin\NRMRL\ReservoirEbullitionStudy\multiResSurvey2016\grtsDesign\fallsLake"
-and "L:\Priv\Cin\NRMRL\ReservoirEbullitionStudy\multiResSurvey2016\grtsDesign\fallsLakeNew"
+* See below for shapefiles
 
 # SURVEY DESIGN
 * Design code was at "C:\Users\JBEAULIE\GitRepository\mulitResSurvey\ohio2016\grts\fallsLake.R".
