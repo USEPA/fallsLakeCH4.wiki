@@ -19,13 +19,13 @@
 |Matrix type|soil, sediment, etc|SW for surface water|
 |Type|UKN for unknown. DUP for duplicate. BLK for field blank.|Replicate 1 of a duplicate sample will be reported as UKN.  Rep 2 will be reported as DUP.|
 
-* 20180124.FL.02.0.1.1.SW.UNK corresponds to:
-* collection date = 20180124
-* SiteID = Falls Lake, site 02
-* Sample depth = 0.1
-* replicate = 1
-* Matrix type = surface water
-* Type = unknown
+- 20180124.FL.02.0.1.1.SW.UNK corresponds to:  
+  - collection date = 20180124  
+  - SiteID = Falls Lake, site 02  
+  - Sample depth = 0.1  
+  - replicate = 1  
+  - Matrix type = surface water  
+  - Type = unknown  
 
  
 
